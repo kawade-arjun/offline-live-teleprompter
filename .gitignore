@@ -11,3 +11,4 @@ offline_ai_teleprompter/models/merged/
 # Recorded raw vlog footage and generated demo clips
 offline_ai_teleprompter/output/*.mp4
 offline_ai_teleprompter/dataset/demo_videos/
+offline_ai_teleprompter/dataset/raw_videos/
