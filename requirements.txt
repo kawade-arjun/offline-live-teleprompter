@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers>=4.50.0
+accelerate
+peft
+trl
+datasets
+opencv-python
+pillow
+num2words
+rouge-score

@@ -1,0 +1,30 @@
+{
+  "base_model_dir": "/Users/kawade_arjun/Documents/Projects/Teleprompter/offline_ai_teleprompter/models/base/SmolVLM2-500M-Video-Instruct",
+  "train_examples": 150,
+  "epochs": 3,
+  "grad_accum": 4,
+  "lr": 0.0002,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "train_seconds": 175.7,
+  "history": [
+    {
+      "epoch": 1,
+      "mean_loss": 3.7042,
+      "optim_steps": 38
+    },
+    {
+      "epoch": 2,
+      "mean_loss": 2.8841,
+      "optim_steps": 76
+    },
+    {
+      "epoch": 3,
+      "mean_loss": 2.5876,
+      "optim_steps": 114
+    }
+  ],
+  "sanity_sample_mode": "story",
+  "sanity_sample_target": "The late afternoon sun is slipping behind the trees, painting this quiet park trail in warm gold.",
+  "sanity_sample_prediction": "The warm sunlight is shining through the trees, casting a golden glow on the calm lake below."
+}

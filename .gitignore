@@ -1,0 +1,13 @@
+# Apple Silicon Python venv
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Large offline model weights (>100MB GitHub limit; cached/merged locally)
+offline_ai_teleprompter/models/base/
+offline_ai_teleprompter/models/merged/
+
+# Recorded raw vlog footage and generated demo clips
+offline_ai_teleprompter/output/*.mp4
+offline_ai_teleprompter/dataset/demo_videos/
