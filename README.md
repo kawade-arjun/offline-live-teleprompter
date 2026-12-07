@@ -1,6 +1,6 @@
-# Offline AI Vision-Powered Live Teleprompter (macOS Apple Silicon)
+# Offline AI Vision-Powered Live Teleprompter 
 
-A **100% offline** multimodal AI teleprompter for vloggers built for **macOS Apple Silicon (PyTorch MPS)** and **OpenCV**.
+A **100% offline** multimodal AI teleprompter for vloggers built **PyTorch MPS** and **OpenCV**.
 
 Instead of transcribing your voice, the webcam watches the live scene in front of you and a fine-tuned Vision-Language Model (`SmolVLM2-500M-Video-Instruct` + LoRA) generates short, natural, spoken-style talking points (12–20 words) displayed in a rolling 2-line HUD at the top of your preview window—while saving a **clean, raw `.mp4`** recording with zero text burned in.
 
